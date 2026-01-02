@@ -1,0 +1,6 @@
+sale_id,emp_id,product,quantity,price,sale_date
+1001,105,Laptop,2,75000,2024-01-10
+1002,105,Mobile,5,30000,2024-02-18
+1003,106,Headphones,10,2500,2024-03-05
+1004,105,Tablet,3,40000,2024-04-22
+1005,106,Monitor,4,15000,2024-05-14
